@@ -1,0 +1,17 @@
+# model dosyaları
+fine_tuned_model/*
+!fine_tuned_model/README.md
+
+# diğer büyük dosyalar
+*.safetensors
+*.pt
+*.pth
+
+# Jupyter notebook checkpoint'leri
+.ipynb_checkpoints
+
+# sistem dosyaları
+.DS_Store
+*.log
+__pycache__/
+*.py[cod]
